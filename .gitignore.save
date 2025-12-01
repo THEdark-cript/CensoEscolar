@@ -1,0 +1,20 @@
+# Ignorar CSV gigante
+data/censo_escolar_2024.csv
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
+
+# Ignorar ambientes virtuais Python
+venv/
+
+# Ignorar dependências do Node (se tiver React junto)
+node_modules/
+
+# Ignorar arquivos do sistema
+__pycache__/
+.DS_Store
+data/censo_escolar_2024.csv
+data/censo_escolar_2024.csv
+data/censo_escolar_2024.csv
+
