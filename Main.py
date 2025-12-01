@@ -39,7 +39,7 @@ def gerar_json():
     with open(OUT_TOP3, "w", encoding="utf-8") as f:
         json.dump(top3.to_dict(orient="records"), f, ensure_ascii=False, indent=4)
 
-    print(f"✅ Arquivos gerados:\n- {OUT_ALL} (todas as IEs da Paraíba)\n- {OUT_TOP3} (Top 3 IEs da Paraíba)")
+    print(f" Arquivos gerados:\n- {OUT_ALL} (todas as IEs da Paraíba)\n- {OUT_TOP3} (Top 3 IEs da Paraíba)")
 
 if __name__ == "__main__":
     gerar_json()
